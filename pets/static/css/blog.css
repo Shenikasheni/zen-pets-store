@@ -1,0 +1,31 @@
+#blog{
+  background-color:  #BDC3C7;
+}
+#blog img{
+  height: 250px;
+}
+#blog .card{
+  height: 100%;
+  box-shadow: 0px 0px 1px 1px grey;
+}
+#blog .card:hover{
+position: relative;
+top:8px;
+}
+
+/* .blog_dog{
+  
+  color: white;
+  overflow: hidden;
+  display: inline-block;
+  position: relative;
+  animation-name: runAnimation;
+  animation-duration: 30s ;
+
+}
+@keyframes runAnimation {
+  0%   { left:0px; top:0px;}
+  25%  { left:1000px; top:0px;}
+ 
+  100% {left:0px; top:0px;}
+} */

@@ -1,0 +1,29 @@
+#contact{
+    background-color: aliceblue;
+}
+#contact h1{
+    color: #87CEEB;
+}
+#contact .top{
+    height:350px;
+    background-color:#001f3e;
+    color: white;
+    border-radius: 0px 0px 350px 0px;
+}
+#contact .main i{
+    background-color: #001f3e;
+    border-radius: 50%;
+    color: #87CEEB;
+}
+#contact button{
+    background-color: #001f3e;
+    color: white;
+    border-radius: 25px;
+    padding: 5px;
+    border: 1px solid #001f3e;
+}
+#contact button:hover{
+    background-color:#365d80;
+    border: 1px solid #87CEEB;
+    color: #87CEEB;
+}

@@ -1,0 +1,43 @@
+{% extends 'petsapp/shop_base.html' %}
+{% load static %}
+{% block title %}
+  
+  <title>ProductDetail</title>
+  <link rel="stylesheet" href="{% static 'css/productdetail.css' %}?v=1.0 ">
+
+{% endblock %}
+{% block content %}
+   
+  <section id="one">
+    
+    <div class="container my-4">
+        <div class="row pt-4">
+            <div class="col-sm-6 text-center align self-center mt-4 pt-4">
+                <img src="{{product.image.url}}" alt="" class="img-fluid img-thumbnail">
+
+            </div>
+            <div class="col-sm-5 offset-sm-1 mt-4 pt-4">
+                <h2>{{product.name}}</h2>
+                <hr>
+                <p>Description:{{product.description}}</p>
+                <h4>₹{{product.price}}</h4>
+                {% if request.session %}
+                {% if items_already_in_cart %}
+                {% else %}
+                <form action="{% url 'add_cart' %}" class="btn-block" method="get">
+                       {% csrf_token %}
+                       <input type="hidden" name="proid" value="{{product.id}}" id="proid">
+                       <button type="submit" class="btn btn-info shadow px-5 py-2 ms-4">Add to cart</button>
+                </form>
+                {% endif %}
+                {% endif %}
+                
+            </div>
+            
+            
+
+        </div>
+    </div>
+
+  </section>
+{% endblock %}

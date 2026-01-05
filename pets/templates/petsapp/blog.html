@@ -1,0 +1,247 @@
+{% extends 'petsapp/base.html' %}
+{% load static %}
+{% block title %}
+<title>blog</title>
+<link rel="stylesheet" href="{% static 'css/blog.css' %} ?v=1.0 ">
+{% endblock %}
+{% block content %}
+{% load static %}
+<section id="blog">
+  <!-- carousel -->
+  <div class="top_img">
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="1000">
+          <img src="{% static 'images/blog5.jpg' %}" class="d-block w-100 pt-5" alt="..." style="height: 100%">
+        </div>
+        <div class="carousel-item" data-bs-interval="1000">
+          <img src="{% static 'images/blog2.webp' %}" class="d-block w-100 pt-5" alt="..." style="height: 100%;">
+        </div>
+        <div class="carousel-item" data-bs-interval="1000">
+          <img src="{% static 'images/blog3.jpg' %}" class="d-block w-100 pt-5" alt="..." style="height: 100%">
+        </div>
+        <div class="carousel-item" data-bs-interval="1000">
+          <img src="{% static 'images/blog4.jpg' %}" class="d-block w-100 pt-5 " alt="..." style="height: 100%">
+        </div>
+        <div class="carousel-item" data-bs-interval="1000">
+          <img src="{% static 'images/blog1.webp' %}" class="d-block w-100 pt-5" alt="..." style="height: 100%">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+  <!-- blog content -->
+   <div class="container-fluid p-3">
+    <h2 class=" p-2">Read our Blogs</h2>
+    <p class="p-2 pt-0">Stay updated with the latest trends, pet stories, and helpful insights.From pet care to training, our blog has everything you need to keep your pet happy and healthy.</p>
+    <!-- blog row1 -->
+     
+    <h3 class="blog_dog p-2">Dogs</h3>
+     <div class="row row-cols-1 row-cols-md-4 g-3 p-3 blogcontent">
+      
+      <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogimg1.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Labrador Retriever </h5>
+        <p class="card-text">Friendly, outgoing, and highly trainable, Labradors are the ultimate family companion.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 1 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogimg2.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">German Shepherd</h5>
+        <p class="card-text">Intelligent, loyal, and courageous, German Shepherds make excellent working dogs and family pets.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 30 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogimg3.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Golden Retriever</h5>
+        <p class="card-text">Known for their gentle temperament and loyalty, Golden Retrievers are a favorite among families and service dog roles.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 1 day ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogimg4.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Bulldog</h5>
+        <p class="card-text">With their distinctive wrinkled faces and calm nature, Bulldogs are perfect for laid-back, affectionate companionship.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 3 days ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogimg5.webp' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Beagle</h5>
+        <p class="card-text">Energetic, curious, and friendly, Beagles are great companions for families and outdoor enthusiasts.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 1 month ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blog1.webp' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Poodle</h5>
+        <p class="card-text">Elegant, intelligent, and hypoallergenic, Poodles are perfect for families with allergies and those seeking a smart companion.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 2 months ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogimg6.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Yorkshire Terrier</h5>
+        <p class="card-text">Small in size but big in personality, Yorkies are spunky, loyal, and full of charm.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 2 months ago</small>
+      </div>
+    </div>
+  </div>
+    </div>
+    <h3 class="blog_dog p-2">Cats</h3>
+    <div class="row row-cols-1 row-cols-md-4 g-3 p-3 blogcontent">
+      
+      <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogcat1.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Labrador Retriever </h5>
+        <p class="card-text">Friendly, outgoing, and highly trainable, Labradors are the ultimate family companion.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 1 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogcat2.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">German Shepherd</h5>
+        <p class="card-text">Intelligent, loyal, and courageous, German Shepherds make excellent working dogs and family pets.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 30 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogcat3.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Golden Retriever</h5>
+        <p class="card-text">Known for their gentle temperament and loyalty, Golden Retrievers are a favorite among families and service dog roles.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 1 day ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogcat4.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Bulldog</h5>
+        <p class="card-text">With their distinctive wrinkled faces and calm nature, Bulldogs are perfect for laid-back, affectionate companionship.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 3 days ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogcat5.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Beagle</h5>
+        <p class="card-text">Energetic, curious, and friendly, Beagles are great companions for families and outdoor enthusiasts.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 1 month ago</small>
+      </div>
+    </div>
+  </div>
+ 
+ 
+    </div>
+    <h3 class="blog_dog p-2">Rabbits</h3>
+    <div class="row row-cols-1 row-cols-md-4 g-3 p-3 blogcontent">
+      
+      <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogrb1.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Labrador Retriever </h5>
+        <p class="card-text">Friendly, outgoing, and highly trainable, Labradors are the ultimate family companion.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 1 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogrb2.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">German Shepherd</h5>
+        <p class="card-text">Intelligent, loyal, and courageous, German Shepherds make excellent working dogs and family pets.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 30 mins ago</small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static 'images/blogrb3.jpg' %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Golden Retriever</h5>
+        <p class="card-text">Known for their gentle temperament and loyalty, Golden Retrievers are a favorite among families and service dog roles.</p>
+      </div>
+      <div class="card-footer">
+        <small class="text-body-secondary">Last updated 1 day ago</small>
+      </div>
+    </div>
+  </div>
+
+ 
+ 
+ 
+    </div>
+   </div>
+</section>
+</section>
+{% endblock %}

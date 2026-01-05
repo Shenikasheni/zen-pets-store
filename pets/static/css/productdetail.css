@@ -1,0 +1,16 @@
+#navbar a{
+    color: #87CEEB;
+}
+#navbar a:hover{
+    color: white;
+}
+#header .navbar{
+    background-color:#001f3e ;
+    color: #87CEEB;
+}
+#header .btn{
+    background-color:#87CEEB ;
+    color: #001f3e;
+    border-radius: 25px;
+   
+}

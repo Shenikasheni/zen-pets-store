@@ -1,0 +1,83 @@
+#navbar a{
+    color: #87CEEB;
+}
+#navbar a:hover{
+    color: white;
+}
+#shop .top{
+    background-color:#001f3e;
+    color: #87CEEB;
+    height: 340px;
+    border-radius: 0px 0px 400px 0px;
+}
+#three{
+    background-color: #FFFFFF; 
+
+}
+#three .card {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 50% !important;
+    height: 150px;
+    
+}
+#three .card:hover{
+   position: relative;
+   box-shadow: 0 4px 8px rgba(0, 1, 0, 0.6);
+  
+
+}
+
+#three .card-body {
+    padding: 1.5rem;
+}
+
+/* #three .card-img-top {
+    height: 200px;
+    object-fit: cover; 
+} */
+
+#three .btn {
+    font-weight: bold;
+    text-transform: uppercase;
+    /* background-color: #001f3e; */
+    color: white;
+}
+/* #three .btn:hover{
+    background-color:#1F3A64 ;
+    color: #87CEEB;
+} */
+
+#three.card-title {
+    font-size: 1.2rem;
+}
+#products .card{
+    box-shadow: 0px 0px 1px 1px #001f3e;
+    border-radius: 20px;
+    height: 350px;
+}
+#products .card:hover{
+    box-shadow: 0px 0px 3px 2px #87CEEB;
+}
+
+#products .card-footer{
+    background-color:white;
+}
+#products .product_btn{
+    background-color: #001f3e;
+    border-radius: 25px;
+    color: white;
+    border: 1px solid #001f3e;
+}
+#products button:hover{
+    background-color: #1F3A64 ;
+    color: #87CEEB;
+    border-radius: 25px;
+    border: 1px solid #001f3e;
+}
+#products img{
+    height: 50px;
+    max-height: 400px;
+    width: 100%;
+}

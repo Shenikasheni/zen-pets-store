@@ -1,0 +1,146 @@
+{% extends 'petsapp/shop_base.html' %}
+{% load static %}
+{% block title %}
+  <title>Shop</title>
+  
+  <link rel="stylesheet" href="{% static 'css/showcart.css' %} ?v=1.0 ">
+  {% endblock %}
+{% block content %}
+
+<section id="top" >
+<div class="topic  d-flex justify-content-center align-items-center">
+ <h1>My cart</h1>
+</div>
+</section>
+<section id="two" class="p-5 " >
+  <div class="container  p-5">
+    <div class="border rounded  shadow" >
+      {% if cart %}
+      <table class="custom-table ">
+        <thead>
+          <tr>
+            <th>Sr.No</th>
+            <th>Image</th>
+            <th>Product Name</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            
+            <th></th>
+            <th></th>
+            <th></th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for cart in cart %}
+          <tr>
+            <td>{{forloop.counter}}</td>
+            <td><img src="{{cart.product.image.url}}" alt="lion" class="rounded-circle product-img"></td>
+            <td>{{cart.product.name}}</td>
+            <td id="qty-{{ cart.product.id }}">{{cart.quantity}}</td>
+            <td>₹{{cart.product.price}}</td>
+            <td><input type="button" pid="{{cart.product.id}}" class="minus_cart btn " value="-"></td>
+            <td><span id="quantity-{{ cart.product.id }}">{{cart.quantity}}</span></td>
+            <td><input type="button"  pid="{{cart.product.id}}" class="plus_cart btn " value="+"></td>
+            <td><button pid="{{cart.product.id}}" type="submit" class="btn remove_cart">Remove</button></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <div class="empty p-4 text-center fs-4" >Your cart is empty</div>
+      {% endif %}
+      <hr>
+      <div class="p-3 m-3">
+        <a href="" class="btn btn-outline-info  border rounded col-lg-3  float-right" data-bs-toggle="modal" data-bs-target="#exampleModal">Check out</a>
+        <a href="{% url 'shop' %}">← Continue Shopping</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Checkout -->
+ <!-- Button trigger modal -->
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form action="{% url 'checkout' %}" method="POST">
+          {% csrf_token %}
+          <div class="form-group mt-3">
+           <label for="">Name</label>
+           <input type="text" name="name" id="name" class="form-control" placeholder="Enter Your Name">
+          </div>
+          <div class="form-group mt-3">
+            <label for="">Shipping Address</label>
+            <input type="text" name="address" id="address" class="form-control" placeholder="Enter Your Shipping Address">
+           </div>
+           <div class="form-group mt-3">
+            <label for="">Mobile Number</label>
+            <input type="text" name="mbl" id="mbl" class="form-control" placeholder="Enter Your Mobile No.">
+           </div>
+           <input type="submit" class="btn btn-outline-info border rounded col-lg-3 float-right mt-3" value="Make Payment" >
+        </form>
+      </div>
+     
+    </div>
+  </div>
+</div>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+  <!-- Plus -->
+  $('.plus_cart').click(function(){
+    var id=$(this).attr("pid").toString();
+ 
+    console.log(id)
+    $.ajax({
+      type:"get",
+      url:"{% url 'plus_cart' %}",
+      data:{ prod_id:id },
+      success:function(data){
+        $("#quantity-" + id).text(data.quantity);
+        $("#qty-" + id).text(data.quantity);
+      }
+
+    });
+  });
+  <!-- Minus -->
+
+  $('.minus_cart').click(function(){
+    var id=$(this).attr("pid").toString();
+ 
+    console.log(id)
+    $.ajax({
+      type:"get",
+      url:"{% url 'minus_cart' %}",
+      data:{ prod_id:id },
+      success:function(data){
+        $("#quantity-" + id).text(data.quantity);
+        $("#qty-" + id).text(data.quantity);
+      }
+
+    });
+  });
+  <!-- Remove -->
+  $('.remove_cart').click(function(){
+    var id=$(this).attr("pid").toString();
+    var eml=this
+    console.log(id)
+    $.ajax({
+      type:"get",
+      url:"{% url 'remove_cart' %}",
+      data:{ prod_id:id },
+      success:function(data){
+        $(eml).closest('tr').fadeOut();
+      }
+
+    });
+  });
+</script>
+{% endblock %}

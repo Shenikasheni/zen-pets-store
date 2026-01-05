@@ -1,0 +1,29 @@
+#service .top{
+    background-color: #001f3e;
+    height: 350px;
+    width: 100%;
+    color: white;
+    border-radius: 0px 0px 400px 0px;
+}
+#service{
+    background-color: #afbac6;
+}
+#content{
+    background-color: #afbac6;
+}
+#content h4{
+    background-color: #001f3e;
+    border-radius: 50%;
+    font-size: 40px;
+}
+#content h4:hover{
+    font-size: 80px;
+}
+#content .card{
+    box-shadow: 0px 1px 1px 2px  #75818d;
+    background-color: aliceblue;
+}
+#content .card:hover{
+    background-color:  #001f3e;
+    color:  #d9e2eb;
+}

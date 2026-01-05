@@ -1,0 +1,67 @@
+#navbar a{
+    color: #87CEEB;
+}
+#navbar a:hover{
+    color: white;
+}
+#top{
+    background-color: aliceblue;
+}
+#top .topic{
+    background-color:#001f3e ;
+    height: 300px;
+    color: #87CEEB;
+    border-radius: 0px 0px 500px 0px;
+    
+}
+#two {
+    background-color: aliceblue;
+}
+#two thead th{
+    padding: 10px;
+}
+.custom-table {
+    width: 100%;
+    /* border-collapse: collapse; */
+    text-align: center;
+    font-family: Arial, sans-serif;
+    
+  }
+
+  .custom-table thead {
+    background-color: #001f3e; /* Navy Blue */
+    color: #FFFFFF; /* White text */
+  }
+
+  .custom-table th,
+  .custom-table td {
+    padding: 12px;
+    /* border: 1px solid #D3D3D3; */
+  }
+
+  .custom-table tbody tr:hover {
+    background-color: #87CEEB; /* Sky Blue hover */
+    transition: background-color 0.3s ease;
+  }
+
+  .product-img {
+    height: 80px;
+    width: 80px;
+    object-fit: cover;
+    border: 2px solid #D3D3D3;
+  }
+
+  .btn-action {
+    background-color: #001f3e;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  .btn-action:hover {
+    background-color: #003366;
+  }
+

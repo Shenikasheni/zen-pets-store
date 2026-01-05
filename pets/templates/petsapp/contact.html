@@ -1,0 +1,31 @@
+{% extends 'petsapp/base.html' %}
+{% load static %}
+{% block title %}
+<title>Home</title>
+<link rel="stylesheet" href="{% static 'css/contact.css' %}?v=1.0 ">
+{% endblock %}
+{% block content %}
+<section id="contact">
+<div class="top d-flex justify-content-center align-items-center">
+    <h1>Contact</h1>
+</div>
+<div class="main d-flex flex-column justify-content-center">
+    <div class="sub text-center p-5">
+        <i class='bx bxs-phone-call fs-4  p-4 m-4' ></i>
+        <p>Call us on</p>
+        <p><b>+91 7010523648</b></p>
+    </div>
+    <div class="sub text-center p-5">
+        <i class='bx bxs-envelope fs-4  p-4 m-4'></i>
+        <p>Email us at</p>
+        <p><b>shenipets@gmail</b></p>
+    </div>
+    <div class="sub text-center p-5">
+        <i class='bx bxl-whatsapp fs-4  p-4 m-4'></i>
+        <p>Chat with us </p>
+        <p> <button>Send message</button> </p>
+
+    </div>
+</div>
+</section>
+{% endblock %}

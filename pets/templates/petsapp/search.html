@@ -1,0 +1,77 @@
+{% extends 'petsapp/shop_base.html' %}
+{% load static %}
+{% block title %}
+  <title>Shop</title>
+  
+  <link rel="stylesheet" href="{% static 'css/shop.css' %} ?v=1.0 ">
+  {% endblock %}
+{% block content %}
+{% load static %}
+  <section id="shop">
+    <div class="top d-flex justify-content-center align-items-center">
+       <h1>Shop</h1>
+    </div>
+  </section>
+  {% comment %} <section id="three">
+    <h2 class="p-4">Categories</h2>
+    <div class="container-fluid d-flex">
+      <div class="row all d-flex flex-wrap gap-3 pt-5 pb-5 p-3">
+  
+        <!-- Static Card -->
+        <div class="col">
+          <div class="card h-70 allcat m-1"
+               style="background-image: url({% static 'images/4p.png' %});
+                      background-size:cover;
+                      background-position:center;">
+            <div class="card-body text-white bg-dark bg-opacity-50">
+              <h5 class="card-title text-center">All</h5>
+              <a href="{% url 'shop' %}" class="btn  w-100">See more</a>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Dynamic Category Cards -->
+        {% for category in category %}
+        <div class="col">
+          <div class="card h-70 m-1"
+               style="background-image: url('{{ category.img.url }}');
+                      background-size: cover;
+                      background-position: center;">
+            <div class="card-body text-white bg-dark bg-opacity-50">
+              <h5 class="card-title text-center">{{ category.name }}</h5>
+              <a href="{% url 'shop' %}?category={{ category.id }}" class="btn  w-100">See more</a>
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+  
+      </div>
+    </div>
+  </section> {% endcomment %}
+  <section id="products">
+    <div class="container-fluid">
+      <h2 class="p-3">Products</h2>
+      <div class="row row-cols-1 row-cols-md-4 g-2 p-4">
+        {% for product in search %}
+        <div class="col">
+          <div class="card p-3 m-5">
+           <a href="{% url 'productdetail' product.id %}" class="btn">
+            <div class="item">
+            <img src="{{product.image.url}}" class="card-img-top " alt="..." style="height: 150px;">
+          </div>
+          </a>
+            <div class="card-body ">
+              <h5 class="card-title text-center">{{product.name}}</h5>
+              <p class="card-text text-center"><span>₹{{product.price}}</span></p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="{% url 'productdetail' product.id %}" class="p-2 btn product_btn" >Shop now</a>
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+{% endblock %}

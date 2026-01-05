@@ -1,0 +1,61 @@
+{% extends 'petsapp/base.html' %}
+{% load static %}
+{% block title %}
+<title>Home</title>
+<link rel="stylesheet" href="{% static 'css/service.css' %} ?v=1.0 ">
+{% endblock %}
+{% block content %}
+     <section id="service">
+        <div class="top d-flex justify-content-center p-5 align-items-center" >
+           <h1>Services</h1>
+        </div>
+     </section>
+     <section id="content">
+        <div class="container-fluid pt-4 pb-4">
+            <h2 class="text-center p-2">Services for every dog</h2>
+            <div class="row row-cols-1 row-cols-md-4 mt-5 mb-5 g-4 p-4">
+                <div class="col">
+                  <div class="card h-100">
+                    <h4 class="text-center  m-3 p-2">🐕‍🦺</h4>
+                    <!-- <img src="{% static 'images/ser1.jpeg' %}" class="card-img-top p-4" alt="..."> -->
+                    <div class="card-body">
+                      <h5 class="card-title text-center">Dog walking</h5>
+                      <p class="card-text">Our dog walking services provide your pup with the exercise and fun they need. Trust us to keep them happy, healthy, and active on every walk!</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                      <h4 class="text-center  m-3 p-2">🍖</h4>
+                      <!-- <img src="{% static 'images/ser1.jpeg' %}" class="card-img-top p-4" alt="..."> -->
+                      <div class="card-body">
+                        <h5 class="card-title">Healthy Meals</h5>
+                        <p class="card-text">Our dog walking services provide your pup with the exercise and fun they need. Trust us to keep them happy, healthy, and active on every walk!</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col">
+                    <div class="card h-100">
+                      <h4 class="text-center  m-3 p-2">🦮</h4>
+                      <!-- <img src="{% static 'images/ser1.jpeg' %}" class="card-img-top p-4" alt="..."> -->
+                      <div class="card-body">
+                        <h5 class="card-title">Pet Grooming</h5>
+                        <p class="card-text">Our dog walking services provide your pup with the exercise and fun they need. Trust us to keep them happy, healthy, and active on every walk!</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col">
+                    <div class="card h-100">
+                      <h4 class="text-center m-3 p-2">🩺</h4>
+                      <!-- <img src="{% static 'images/ser1.jpeg' %}" class="card-img-top p-4" alt="..."> -->
+                      <div class="card-body">
+                        <h5 class="card-title">Pet Treatment</h5>
+                        <p class="card-text">Our dog walking services provide your pup with the exercise and fun they need. Trust us to keep them happy, healthy, and active on every walk!</p>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+        </div>
+       
+     </section>
+{% endblock %}

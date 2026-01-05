@@ -1,0 +1,93 @@
+#home{
+    background-color:#001f3e !important;
+    
+    color: #808080 ;
+    
+}
+#home h1{
+    /* color: #87CEEB ; */
+    color: #F0F0F0;
+}
+#home .right img{
+    height: 70vh;
+    max-width: 100%;
+    padding: 0%;
+}
+#home .left button{
+    background-color:transparent ;
+    border: 1px solid #808080 ;
+    color: white;
+    border-radius: 25px !important;
+  
+}
+#home .left button:hover{
+    background-color: #87CEEB ; 
+    border: 1px solid #87CEEB;
+    color: #001f3e;
+}
+#one{
+    background-color:#ffffff;
+}
+#one .card{
+    background-color: #FFFFFF;
+    border: none;
+}
+#one  .btn-custom{
+    background-color: #34495e !important;
+}
+
+
+#one img{
+    height: 40vh;
+}
+#one button{
+    border-radius: 30px; 
+    background-color:#001f3e ; 
+    border:1px solid #001f3e;
+    color: white;
+}
+#one button:hover{
+    background-color: #D3D3D3;
+    border:1px solid #001f3e;
+    color: #001f3e;
+}
+
+#two{
+    background-color: #ffffff; 
+    
+}
+#two  i{
+    font-size: 30px;
+    color:#001f3e;
+}
+
+#two b{
+    color:#001f3e;
+}
+#three{
+    background-color:#ffffff; 
+}
+#three .card {
+    background-color:white;
+    border-radius: 15px;
+    border: 1px solid #7f8c8d;
+}
+#three .card-footer{
+    background-color:white;
+}
+
+#three .card-footer button{
+    
+    background-color:#001f3e;
+    border: 1px solid #001f3e ;
+    border-radius: 25px;
+    color: white;  
+}
+#three .card-footer button:hover{
+    background-color: #D3D3D3;
+    border:1px solid #001f3e;
+    color: #001f3e;
+}
+#home_carousel{
+    background-color: #ffffff;
+}
